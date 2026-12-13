@@ -1,6 +1,6 @@
 # Assisted by Claude Code
 
-# java_build_pack
+# java_build_pack_test
 
 A Refactory harness package for the Java build example.
 
@@ -25,15 +25,16 @@ The score is the mean of the per-item verdicts.
 ## How it is evaluated
 
 Install the package under a Refactory project at
-`.factory/packages/java_build_pack`, then run:
+`.factory/packages/java_build_pack_test`, then run:
 
 ```text
-refactory run java_build_pack/build
+refactory run java_build_pack_test/build
 ```
 
-The package imports `refactory_packages.java_build_pack.ops` and
-`refactory_packages.java_build_pack.tasks:JavaBuildTask`, so the package
-directory name has to be `java_build_pack`.
+The package imports `refactory_packages.java_build_pack_test.ops` and
+`refactory_packages.java_build_pack_test.tasks:JavaBuildTask`, so the package
+directory name has to be `java_build_pack_test`. The name avoids the built-in
+`java_build_pack` package, which a project package cannot replace.
 
 The run needs a Refactory installation with the DSH runtime, a model, and a
 JDK with `javac` and `java` on `PATH`. Without a JDK every item scores zero.

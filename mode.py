@@ -16,8 +16,8 @@ from __future__ import annotations
 
 from refactory_dsh import nn
 
-OPS = "refactory_packages.java_build_pack.ops"
-TASK = "refactory_packages.java_build_pack.tasks:JavaBuildTask"
+OPS = "refactory_packages.java_build_pack_test.ops"
+TASK = "refactory_packages.java_build_pack_test.tasks:JavaBuildTask"
 
 BUILD_PROMPT = """\
 Write `build.sh` in this directory for the Java item `{{item_id}}`.

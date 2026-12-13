@@ -7,8 +7,8 @@ from refactory_dsh.nn import Package
 from .mode import BuildPack
 
 PACKAGE = Package(
-    name="java_build_pack",
+    name="java_build_pack_test",
     description="write a javac/java build script for any small Java source tree",
     modes=(BuildPack,),
-    ops=("refactory_packages.java_build_pack.ops",),
+    ops=("refactory_packages.java_build_pack_test.ops",),
 )
